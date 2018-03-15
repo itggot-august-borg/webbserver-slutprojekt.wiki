@@ -1,0 +1,2 @@
+2018-03-15 
+Idag har börjat med min projektbeskrivning. Jag har ingen jättestor bild av hur chatsystemet kommer se ut men dokumentet i classroom beskriver grundtanken. Jag har även gjort ett ER-diagram som också ligger i dokumentet. Jag påbörjade även sekvensdiagram men hade lite svårt att komma på hur det fungerar. Nästa gång skall jag göra klart sekvensdiagrammet och förmodligen ha en större plan om hur chatsystemet skall se ut och även påbörja det.
