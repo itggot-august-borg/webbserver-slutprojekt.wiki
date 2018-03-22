@@ -1,2 +1,5 @@
 2018-03-15 
 Idag har börjat med min projektbeskrivning. Jag har ingen jättestor bild av hur chatsystemet kommer se ut men dokumentet i classroom beskriver grundtanken. Jag har även gjort ett ER-diagram som också ligger i dokumentet. Jag påbörjade även sekvensdiagram men hade lite svårt att komma på hur det fungerar. Nästa gång skall jag göra klart sekvensdiagrammet och förmodligen ha en större plan om hur chatsystemet skall se ut och även påbörja det.
+
+2018-03-22
+Idag försov jag mig men jag fick gjort lite iallafall. Med lite hjälp kunde fattar jag nu hur sekvensdiagrammen för applikationen fungerar. Jag har under dagens lektion gjort ett sekvensdiagram för login-funktionen och även ett för chatten hur många till många relationen fungerar. Svårigheter jag stötte på var just relationen mellan klienten och server när ett meddelande skall visas i chatten. Nästa lektion skall jag börja konstruera applikationen från grunden då jag byggde den från gammal kod denna lektionen vilket bara var jobbigt.
