@@ -6,3 +6,6 @@ Idag försov jag mig men jag fick gjort lite iallafall. Med lite hjälp kunde fa
 
 2018-03-29
 Utifrån feedbacken från mailet har jag idag gjort en idéskiss, konstruerat ett ER diagram då det gamla inte stämde och även gjort ett sekvensdiagram för chatfunktionen. Svårigheter var idag igen relationen i diagramen. Jag hann lite smått påbörja login funktionen till applikationen vilket jag även kommer fortsätta med nästa gång.
+
+2018-04-12
+Idag har jag skapat en databas till min login funktion. Med hjälp av en äldre funktion kunde jag repetera hur man med hjälp av sqlite länka databasen till min app. Nästa gång skall jag förhoppningsvis bli klar med login-funktionen så jag sedan kan fortsätta med chatrummet. 
